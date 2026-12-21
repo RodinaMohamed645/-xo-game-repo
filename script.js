@@ -1,6 +1,8 @@
 const cells = document.querySelectorAll("[data-cell]");
 let currentPlayer = "X";
 let gameOver = false;
+let scoreX = 0;
+let scoreO = 0;
 const winningCombinations = [
     [0, 1, 2],
     [3, 4, 5],
@@ -28,6 +30,13 @@ cells.forEach(cell => {
 }
 
 if (checkWinner()) {
+    if (currentPlayer === "X") {
+    scoreX++;
+    document.getElementById("score-x").textContent = scoreX;
+} else {
+    scoreO++;
+    document.getElementById("score-o").textContent = scoreO;
+}
     winningCombinations.forEach(combination => {
     if (combination.every(index => cells[index].textContent === currentPlayer)) {
         combination.forEach(index => {
