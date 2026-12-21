@@ -28,6 +28,13 @@ cells.forEach(cell => {
 }
 
 if (checkWinner()) {
+    winningCombinations.forEach(combination => {
+    if (combination.every(index => cells[index].textContent === currentPlayer)) {
+        combination.forEach(index => {
+            cells[index].classList.add("winner");
+        });
+    }
+});
     gameOver = true;
 
     document.getElementById("game-status").textContent =
