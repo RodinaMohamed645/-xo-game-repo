@@ -1,0 +1,106 @@
+/* General styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: #F1F0FA;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Game title */
+h1 {
+    color: #25243B;
+    font-size: 36px;
+}
+
+/* Game board */
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+}
+
+/* Game cells */
+.cell {
+    background: #FFFFFF;
+    border: 2px solid transparent;
+    border-radius: 16px;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #7565D8;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.cell:hover {
+    background: #E5E2F5;
+    transform: translateY(-3px);
+    border-color: #7565D8;
+}
+
+/* Game information */
+.game-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#game-status {
+    color: #25243B;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Restart button */
+#restart-button {
+    background: #7565D8;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#restart-button:hover {
+    background: #5F50B8;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .game-board {
+        grid-template-columns: repeat(3, 85px);
+        grid-template-rows: repeat(3, 85px);
+        gap: 8px;
+    }
+
+    .cell {
+        font-size: 32px;
+    }
+
+    #game-status {
+        font-size: 16px;
+    }
+
+    #restart-button {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+}
