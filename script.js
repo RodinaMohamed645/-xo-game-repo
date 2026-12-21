@@ -64,3 +64,15 @@ function checkWinner() {
         });
     });
 }
+function resetGame() {
+cells.forEach(cell => {
+    cell.textContent = "";
+    cell.classList.remove("winner");
+});
+currentPlayer = "X";
+gameOver = false;
+
+document.getElementById("game-status").textContent =
+    "Player X's turn";
+}
+document.getElementById("restart-button").addEventListener("click", resetGame);
