@@ -34,17 +34,20 @@ h1 {
 /* Game cells */
 .cell {
     background: #FFFFFF;
-    border: none;
-    border-radius: 12px;
+    border: 2px solid transparent;
+    border-radius: 16px;
     font-size: 40px;
     font-weight: bold;
     cursor: pointer;
     color: #7565D8;
-    transition: background 0.2s ease;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
 .cell:hover {
     background: #E5E2F5;
+    transform: translateY(-3px);
+    border-color: #7565D8;
 }
 
 /* Game information */
