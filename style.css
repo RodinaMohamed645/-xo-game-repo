@@ -84,6 +84,21 @@ h1 {
     border-color: #5F50B8;
     transform: scale(1.05);
 }
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.scoreboard p {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
 
 /* Responsive design */
 @media (max-width: 480px) {
