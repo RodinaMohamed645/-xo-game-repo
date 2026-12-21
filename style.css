@@ -78,3 +78,29 @@ h1 {
 #restart-button:hover {
     background: #5F50B8;
 }
+
+/* Responsive design */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .game-board {
+        grid-template-columns: repeat(3, 85px);
+        grid-template-rows: repeat(3, 85px);
+        gap: 8px;
+    }
+
+    .cell {
+        font-size: 32px;
+    }
+
+    #game-status {
+        font-size: 16px;
+    }
+
+    #restart-button {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+}
